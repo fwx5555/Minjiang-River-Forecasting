@@ -1,0 +1,8 @@
+{
+  "alpha": 100.0,
+  "neighbors": 450,
+  "penalty": 0.3,
+  "oof_rmse": 91.21453562295368,
+  "last_selection_label": "2020-12-31",
+  "sha256": "df5dd5667e1d58dc01cca9328ce4f82fa12c9ebb65bd6f5988af13e05c7e14c7"
+}

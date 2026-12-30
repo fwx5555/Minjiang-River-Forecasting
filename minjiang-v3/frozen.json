@@ -1,0 +1,17 @@
+{
+  "weights": {
+    "channel": 0.25,
+    "scale": 0.5,
+    "kernel": 0.25
+  },
+  "pooled_oof_rmse": 93.7575773364371,
+  "last_selection_date": "2021-12-31",
+  "signatures": {
+    "routing.py": "e10bd7aad6ea92f4a388b06e8ad1e8c8f465f5c180bd9c797bc5deee146dd747",
+    "scale_routing.py": "ec6132c354f4add02152ea2d8c9c6fe5b6fdd618c919616d84802d85cfffa550",
+    "kernel_routing.py": "2187eca1b10bd674dbf47744a1c8386883b00e27f8dbe24d7fafeccfa3f96662",
+    "lock.json": "c4e6ce4b0a53825e13891d392a922557734d33bc7e7372d6ee6c2f9a18f9ecd9",
+    "scale_choice.json": "3d7ab5aea08782b56c84f9ca1816bab7fea0094226befba47a5cfdf7411c42fa",
+    "kernel_choice.json": "940393cab5e90113aff4372462dd8d9c507a1d8d0a84b8842d220b2166465874"
+  }
+}

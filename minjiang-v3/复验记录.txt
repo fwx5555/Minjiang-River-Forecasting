@@ -1,0 +1,5 @@
+本机复验时间 2026-11-21 19:53:56 +08:00
+同一 reproduce.py 从独立空目录和交付目录各运行一次，成功退出，730 个日期、6 个模型版本的预测 CSV 逐字节相同。
+feedback_predictions.csv SHA-256 62427c9a4b6025a5f4614f913f9bd75e3366a3d91f0ec96807a9c69a14968cb3
+单日重放 2023-05-04 与基准回测相差小于 1e-9 m³/s。2024-01-01 无标签推理成功。
+Windows-MCP：从项目外新建 Codex app-server 发现 8 个工具；独立 stdio 客户端握手并通过 DisplayInventory 读到 1 台 2880×1800 显示器。

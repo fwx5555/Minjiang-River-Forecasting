@@ -1,0 +1,33 @@
+{
+  "train_2019": {
+    "q_median": 385.37,
+    "prior_weights": [
+      0.5078928196920545,
+      0.49865981686282834,
+      0.6711786970229892,
+      0.5818989853311467
+    ],
+    "training_counts": [
+      148,
+      34,
+      101,
+      82
+    ],
+    "last_training_target": "2019-12-31"
+  },
+  "forward_test": "2020",
+  "relative_rmse_gain": -0.0044885689620137725,
+  "paired_block14_interval": [
+    -0.01420245140583839,
+    0.0064546006254081615
+  ],
+  "gate_accepted": false,
+  "threshold": {
+    "rmse_gain_at_least": 0.01,
+    "mae_no_worse": true,
+    "lower_bound_positive": true
+  },
+  "selected": "v4_fixed",
+  "code_sha256": "7c7aa04563bcfbb04f4701ddc7d5b79bb5b49315d0cb99d332a8a8d4f745c98c",
+  "oof_sha256": "92743552bfc89ce2803b100db80d4c1fa020f1c08f15735be6e6b81a8c7fc383"
+}

@@ -1,0 +1,12 @@
+{
+  "0": {
+    "directory": "results",
+    "model": "hydro_ensemble",
+    "validation_rmse": 1194.824175246114
+  },
+  "7": {
+    "directory": "results_delay7_extra",
+    "model": "hydro_linear",
+    "validation_rmse": 1728.0275513255897
+  }
+}

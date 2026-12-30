@@ -1,0 +1,38 @@
+{
+  "last_selection_label": "2020-12-31",
+  "n": 731,
+  "family": null,
+  "weight": 0.0,
+  "reference": {
+    "rmse": 98.94006402702965,
+    "mae": 35.42748431991961,
+    "peak_rmse": 376.9192553121634
+  },
+  "reference_yearly": {
+    "2019": {
+      "rmse": 125.69645657814662,
+      "mae": 41.50491994768888,
+      "peak_rmse": 479.4950037842243
+    },
+    "2020": {
+      "rmse": 61.60434540596738,
+      "mae": 29.366653707526744,
+      "peak_rmse": 153.51793364733865
+    }
+  },
+  "signatures": {
+    "minjiang-v6/protocol.md": "b1404825ac448e2626d4dbd0c8bc79a0af1a7b50c88caf294dba50bd8135ef1e",
+    "minjiang-v6/compare.py": "a961a06034addbf089877cb994c0561fdbdb32ee30e2253869ce756a0b7a6d94",
+    "minjiang-v4/results/frozen.json": "5f4d59fd6a9dd64cd64d7cb00d5dee218dc51e5d9b5ba278247041ccd14550a2",
+    "minjiang-v4/results/validation_oof.csv": "92743552bfc89ce2803b100db80d4c1fa020f1c08f15735be6e6b81a8c7fc383",
+    "minjiang-v6/transfer.py": "ba1c776cb97099cf3b07e1b6ff4f6ba751de85c2039d63e282411546fda5c902",
+    "minjiang-v6/transfer/choice.json": "4dda6c038f0e6de3ab9e3eacad40d28987e11d95d2eefc1f0157b4bebf80724b",
+    "minjiang-v6/transfer/oof.csv": "601296d206434994947740e99aa94be834e63ad8942467a295a097e66967d754",
+    "minjiang-v6/weather.py": "b53dfad875cbfe18f589786764f181d5801b82ad088c5b3e04560c6121ce8eaf",
+    "minjiang-v6/weather/choice.json": "1e0da7e1d1f0b875e1fbf7d9ed7e0ce54b4a34b6ecefacf8e64b75a5bbd34250",
+    "minjiang-v6/weather/oof.csv": "f2af7674a31a3715815f546dd6f01a21f2bc8627e66ad9bbe77e3d2a5b72a8f1",
+    "minjiang-v6/trees.py": "6a15c85287bcb698e35dd3957670eb364dd0eff25b67f151e46068ed5f9616d2",
+    "minjiang-v6/trees/choice.json": "7a437c69ef797550bc863f69e0545f57c5fa809026b6c426f1bb0f78c36c08a7",
+    "minjiang-v6/trees/oof.csv": "98cd81cb5b94c6726b9697546d9846114c41c8cc36d635ff19917211aea197f0"
+  }
+}

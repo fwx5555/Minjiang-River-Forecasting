@@ -1,0 +1,19 @@
+{
+  "last_selection_label": "2020-12-31",
+  "weights": {
+    "prior": 0.5,
+    "local": 0.5,
+    "ar": 0.0
+  },
+  "inner_n": 731,
+  "inner_rmse": 98.94006402702965,
+  "component_signatures": {
+    "prior_lock.json": "ea16fbcd5bb4fd128d5191c340d48efa0f48c436e249eca3bbafbfaecbe1a52a",
+    "candidate_choice.json": "f6653d4886d963339a3b6208278a484067106fd6e446e9005090d920ec67f1b0",
+    "ar_lock.json": "09c1e3fd7b56ff3034dcb78da7dd8a7422b5eed70d190aea199f69203d26d5d8",
+    "run.py": "38eabae6f87c2da786c567bf4ec849861775229a4160ff4298bf47a4b6b16b4f",
+    "ar_model.py": "6d0f9bd03476c478e3d177ca1aebbc8879fb584175f971a5a7bfc9985cafbcef",
+    "prior.py": "b4527f621ac4621363c123ce5e826b7dd3ee2a983b7472adf284fd2f875c1126",
+    "candidate.py": "df5dd5667e1d58dc01cca9328ce4f82fa12c9ebb65bd6f5988af13e05c7e14c7"
+  }
+}

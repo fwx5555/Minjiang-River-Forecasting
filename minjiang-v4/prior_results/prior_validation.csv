@@ -1,0 +1,122 @@
+branch,parameters,rmse
+channel,"{""family"": ""group"", ""alpha"": 0.03}",122.9402044160601
+channel,"{""family"": ""group"", ""alpha"": 0.1}",123.16015560536056
+channel,"{""family"": ""group"", ""alpha"": 0.3}",123.77006979493375
+channel,"{""family"": ""group"", ""alpha"": 1.0}",125.65798024903727
+channel,"{""family"": ""group"", ""alpha"": 3.0}",130.18664044832383
+channel,"{""family"": ""group"", ""alpha"": 10.0}",142.40517402720067
+channel,"{""family"": ""group"", ""alpha"": 30.0}",162.72586231693964
+channel,"{""family"": ""group"", ""alpha"": 100.0}",195.64982921413772
+channel,"{""family"": ""group"", ""alpha"": 300.0}",235.89350497574122
+channel,"{""family"": ""v2"", ""alpha"": 0.03}",122.3431407669297
+channel,"{""family"": ""v2"", ""alpha"": 0.1}",120.41057231923146
+channel,"{""family"": ""v2"", ""alpha"": 0.3}",118.92988799199387
+channel,"{""family"": ""v2"", ""alpha"": 1.0}",116.31180030281519
+channel,"{""family"": ""v2"", ""alpha"": 3.0}",113.93935764422629
+channel,"{""family"": ""v2"", ""alpha"": 10.0}",115.9702523388243
+channel,"{""family"": ""v2"", ""alpha"": 30.0}",124.49883161550832
+channel,"{""family"": ""v2"", ""alpha"": 100.0}",137.94559184761994
+channel,"{""family"": ""v2"", ""alpha"": 300.0}",150.08867634295865
+channel,"{""family"": ""channel"", ""alpha"": 0.03}",114.52407517317276
+channel,"{""family"": ""channel"", ""alpha"": 0.1}",112.10251261042467
+channel,"{""family"": ""channel"", ""alpha"": 0.3}",112.00387171192914
+channel,"{""family"": ""channel"", ""alpha"": 1.0}",111.95170445518619
+channel,"{""family"": ""channel"", ""alpha"": 3.0}",111.00124277725506
+channel,"{""family"": ""channel"", ""alpha"": 10.0}",108.20346310411406
+channel,"{""family"": ""channel"", ""alpha"": 30.0}",104.4427358637947
+channel,"{""family"": ""channel"", ""alpha"": 100.0}",101.49071681574185
+channel,"{""family"": ""channel"", ""alpha"": 300.0}",102.63720313592346
+channel,"{""family"": ""storm"", ""alpha"": 0.03}",120.28441910969678
+channel,"{""family"": ""storm"", ""alpha"": 0.1}",116.39870883829389
+channel,"{""family"": ""storm"", ""alpha"": 0.3}",112.98223779848466
+channel,"{""family"": ""storm"", ""alpha"": 1.0}",108.44646158604525
+channel,"{""family"": ""storm"", ""alpha"": 3.0}",104.09719829279365
+channel,"{""family"": ""storm"", ""alpha"": 10.0}",101.79366652713695
+channel,"{""family"": ""storm"", ""alpha"": 30.0}",102.35756826594204
+channel,"{""family"": ""storm"", ""alpha"": 100.0}",104.86565319369372
+channel,"{""family"": ""storm"", ""alpha"": 300.0}",108.25571746715846
+channel,"{""family"": ""channel_storm"", ""alpha"": 0.03}",104.69769195586343
+channel,"{""family"": ""channel_storm"", ""alpha"": 0.1}",104.98612919793918
+channel,"{""family"": ""channel_storm"", ""alpha"": 0.3}",105.33494735345099
+channel,"{""family"": ""channel_storm"", ""alpha"": 1.0}",104.90311996121316
+channel,"{""family"": ""channel_storm"", ""alpha"": 3.0}",104.09524375651303
+channel,"{""family"": ""channel_storm"", ""alpha"": 10.0}",102.59643648801617
+channel,"{""family"": ""channel_storm"", ""alpha"": 30.0}",100.53352601005096
+channel,"{""family"": ""channel_storm"", ""alpha"": 100.0}",98.91055883411003
+channel,"{""family"": ""channel_storm"", ""alpha"": 300.0}",100.2731639880366
+channel,"{""family"": ""network"", ""alpha"": 0.03}",151.6930615633722
+channel,"{""family"": ""network"", ""alpha"": 0.1}",131.85053123773727
+channel,"{""family"": ""network"", ""alpha"": 0.3}",119.78415578979617
+channel,"{""family"": ""network"", ""alpha"": 1.0}",112.06628002663484
+channel,"{""family"": ""network"", ""alpha"": 3.0}",108.9310730647878
+channel,"{""family"": ""network"", ""alpha"": 10.0}",107.33996471795673
+channel,"{""family"": ""network"", ""alpha"": 30.0}",106.56789619512688
+channel,"{""family"": ""network"", ""alpha"": 100.0}",106.3657435129468
+channel,"{""family"": ""network"", ""alpha"": 300.0}",106.75764160505474
+channel,"{""family"": ""network_storm"", ""alpha"": 0.03}",109.75070425910776
+channel,"{""family"": ""network_storm"", ""alpha"": 0.1}",103.01849243605903
+channel,"{""family"": ""network_storm"", ""alpha"": 0.3}",99.21558895717946
+channel,"{""family"": ""network_storm"", ""alpha"": 1.0}",98.54303400840394
+channel,"{""family"": ""network_storm"", ""alpha"": 3.0}",100.45568171652788
+channel,"{""family"": ""network_storm"", ""alpha"": 10.0}",101.84541665175533
+channel,"{""family"": ""network_storm"", ""alpha"": 30.0}",102.06097212605776
+channel,"{""family"": ""network_storm"", ""alpha"": 100.0}",102.52333049047765
+channel,"{""family"": ""network_storm"", ""alpha"": 300.0}",103.12594364519155
+scale,"{""kind"": ""linear"", ""alpha"": 3, ""exponent"": 0.75}",137.8479713459749
+scale,"{""kind"": ""linear"", ""alpha"": 3, ""exponent"": 1.5}",130.2128714587972
+scale,"{""kind"": ""linear"", ""alpha"": 3, ""exponent"": 2.0}",129.25311884519442
+scale,"{""kind"": ""linear"", ""alpha"": 30, ""exponent"": 0.75}",125.14950114983215
+scale,"{""kind"": ""linear"", ""alpha"": 30, ""exponent"": 1.5}",119.55863531605182
+scale,"{""kind"": ""linear"", ""alpha"": 30, ""exponent"": 2.0}",118.63895446560703
+scale,"{""kind"": ""linear"", ""alpha"": 120, ""exponent"": 0.75}",121.8453244615691
+scale,"{""kind"": ""linear"", ""alpha"": 120, ""exponent"": 1.5}",116.34641275355438
+scale,"{""kind"": ""linear"", ""alpha"": 120, ""exponent"": 2.0}",116.00142937783194
+scale,"{""kind"": ""linear"", ""alpha"": 500, ""exponent"": 0.75}",121.01991805232859
+scale,"{""kind"": ""linear"", ""alpha"": 500, ""exponent"": 1.5}",115.85076561447319
+scale,"{""kind"": ""linear"", ""alpha"": 500, ""exponent"": 2.0}",116.97726396764263
+scale,"{""kind"": ""linear"", ""alpha"": 1800, ""exponent"": 0.75}",120.99070632017893
+scale,"{""kind"": ""linear"", ""alpha"": 1800, ""exponent"": 1.5}",117.0182042774246
+scale,"{""kind"": ""linear"", ""alpha"": 1800, ""exponent"": 2.0}",118.98974863645972
+scale,"{""kind"": ""gated"", ""alpha"": 3, ""exponent"": 0.75}",114.56596906935114
+scale,"{""kind"": ""gated"", ""alpha"": 3, ""exponent"": 1.5}",107.90966360459471
+scale,"{""kind"": ""gated"", ""alpha"": 3, ""exponent"": 2.0}",103.77361036903238
+scale,"{""kind"": ""gated"", ""alpha"": 30, ""exponent"": 0.75}",107.5612235342852
+scale,"{""kind"": ""gated"", ""alpha"": 30, ""exponent"": 1.5}",105.18544833124204
+scale,"{""kind"": ""gated"", ""alpha"": 30, ""exponent"": 2.0}",102.3557063350534
+scale,"{""kind"": ""gated"", ""alpha"": 120, ""exponent"": 0.75}",104.74180506397985
+scale,"{""kind"": ""gated"", ""alpha"": 120, ""exponent"": 1.5}",101.89923099247095
+scale,"{""kind"": ""gated"", ""alpha"": 120, ""exponent"": 2.0}",99.23468908510033
+scale,"{""kind"": ""gated"", ""alpha"": 500, ""exponent"": 0.75}",104.19520684155111
+scale,"{""kind"": ""gated"", ""alpha"": 500, ""exponent"": 1.5}",101.0856606738128
+scale,"{""kind"": ""gated"", ""alpha"": 500, ""exponent"": 2.0}",98.47121570187497
+scale,"{""kind"": ""gated"", ""alpha"": 1800, ""exponent"": 0.75}",106.9196373056036
+scale,"{""kind"": ""gated"", ""alpha"": 1800, ""exponent"": 1.5}",103.91058238128458
+scale,"{""kind"": ""gated"", ""alpha"": 1800, ""exponent"": 2.0}",102.31970739089074
+kernel,"{""bandwidth"": 1.0, ""penalty"": 0.03}",134.5153209205128
+kernel,"{""bandwidth"": 1.0, ""penalty"": 0.3}",133.5808029986923
+kernel,"{""bandwidth"": 1.0, ""penalty"": 3.0}",137.71909321310088
+kernel,"{""bandwidth"": 4.0, ""penalty"": 0.03}",127.8161767709586
+kernel,"{""bandwidth"": 4.0, ""penalty"": 0.3}",117.61264519026166
+kernel,"{""bandwidth"": 4.0, ""penalty"": 3.0}",118.95727186567255
+kernel,"{""bandwidth"": 16.0, ""penalty"": 0.03}",114.77650305196524
+kernel,"{""bandwidth"": 16.0, ""penalty"": 0.3}",109.05191045340187
+kernel,"{""bandwidth"": 16.0, ""penalty"": 3.0}",114.47720587295154
+blend,"[0.0, 0.0, 1.0]",109.05191045340187
+blend,"[0.0, 0.25, 0.75]",102.81776886935603
+blend,"[0.0, 0.5, 0.5]",98.81933984412616
+blend,"[0.0, 0.75, 0.25]",97.33254424603585
+blend,"[0.0, 1.0, 0.0]",98.47121570187497
+blend,"[0.25, 0.0, 0.75]",98.45672676432233
+blend,"[0.25, 0.25, 0.5]",93.48321963949282
+blend,"[0.25, 0.5, 0.25]",91.09935001638554
+blend,"[0.25, 0.75, 0.0]",91.50773029023964
+blend,"[0.5, 0.0, 0.5]",92.72143620555651
+blend,"[0.5, 0.25, 0.25]",89.49223948660581
+blend,"[0.5, 0.5, 0.0]",89.07890342194369
+blend,"[0.75, 0.0, 0.25]",92.75199315468518
+blend,"[0.75, 0.25, 0.0]",91.54637796089682
+blend,"[1.0, 0.0, 0.0]",98.54303400840394
+feedback,none,102.09952726568893
+feedback,30,127.41812896613224
+feedback,300,105.65070606031959
+feedback,1500,102.08880744483604

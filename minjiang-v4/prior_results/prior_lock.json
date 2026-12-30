@@ -1,0 +1,31 @@
+{
+  "last_selection_label": "2020-12-31",
+  "branch_parameters": {
+    "channel": {
+      "family": "network_storm",
+      "alpha": 1.0
+    },
+    "scale": {
+      "kind": "gated",
+      "alpha": 500,
+      "exponent": 2.0
+    },
+    "kernel": {
+      "bandwidth": 16.0,
+      "penalty": 0.3
+    }
+  },
+  "weights": {
+    "channel": 0.5,
+    "scale": 0.5,
+    "kernel": 0.0
+  },
+  "calibration_strength": "1500",
+  "source_sha256": {
+    "routing.py": "e10bd7aad6ea92f4a388b06e8ad1e8c8f465f5c180bd9c797bc5deee146dd747",
+    "scale_routing.py": "ec6132c354f4add02152ea2d8c9c6fe5b6fdd618c919616d84802d85cfffa550",
+    "kernel_routing.py": "2187eca1b10bd674dbf47744a1c8386883b00e27f8dbe24d7fafeccfa3f96662",
+    "feedback.py": "e19092aa07c8e58b5cdbe5c8a3027c6fa8e0eff95ec764089fd5ab3bc386bfbf"
+  },
+  "oof_sha256": "7b3885e58b4e47ba585646ca594cfcb3781cdc086ac4e46db6088237648f7b7a"
+}
